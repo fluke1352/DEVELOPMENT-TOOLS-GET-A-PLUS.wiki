@@ -12,13 +12,14 @@ main
 มี intregation app เช่น googledrive googlemaps github codepen จากการได้ทดลองใช้งาน มีความง่ายในการใช้งานเป็นอย่างมาก และะรองรับการทำงานแบบวงรอบ Personal Pro Plan $5 ต่อเดือน, Team Plan $10 ต่อคนต่อเดือน, Enterprise Plan $25 per ต่อคนต่อเดือน
 
 ## Git Project :clipboard:
-เป็นตัวช่วยจัดการงานแบบ kanban ซึ่งมีอยู่ใน github อยู่แล้วแต่ github projects board จะมีแค่บน PCลักษณะการทำงานเข้าใจง่ายเพราะก็เหมือนกับ kanban app ตัวอื่นๆ สามารถทำ automation ได้โดยอิงจากการ pull request และ issue สำหรับการป้อนข้อมูลจะใช้ markdown โดยที่ผู้ใช้จะต้องเขียน markdown เป็นเพราะไม่มีตัวพรีวิวผลลัพธ์markdownให้ดู รองรับการทำงานแบบวงรอบแต่ก็มีความสามารถในการปรับแต่งลักษณะบอร์ดที่น้อย ด้านการทำงานร่วมกับsoftware อื่นๆถ้าเฉพาะตัว projects จะไม่มีตรงนี้( อ้างอิงจาก github docs ) สำหรับด้านค่าใช้จ่ายเฉพาะฟีเจอร์ git projects board จะไม่มีค่าใช้จ่ายใดๆ
+เป็นตัวช่วยจัดการงานแบบ kanban ซึ่งมีอยู่ใน github อยู่แล้วแต่ github projects board จะมีแค่บน PCลักษณะการทำงานเข้าใจง่ายเพราะก็เหมือนกับ kanban app ตัวอื่นๆ สามารถทำ automation ได้โดยอิงจากการ pull request และ issue สำหรับการป้อนข้อมูลจะใช้ markdown โดยที่ผู้ใช้จะต้องเขียน markdown เป็นเพราะไม่มีตัวพรีวิวผลลัพธ์markdownให้ดู รองรับการทำงานแบบวงรอบแต่ก็มีความสามารถในการปรับแต่งลักษณะบอร์ดที่น้อย ด้านการทำงานร่วมกับsoftware อื่นๆถ้าเฉพาะตัว projects จะไม่มีตรงนี้( อ้างอิงจาก github docs ) สำหรับด้านค่าใช้จ่ายเฉพาะฟีเจอร์ git projects จะไม่มีค่าใช้จ่ายใดๆ
 
 
 ## ตารางเปรียบเทียบ :card_file_box:
 | Tools| งบประมาณ| ใช้งานยาก| รองรับกรทำงานแบบวงรอบ| ระบบฟิดแบค| intication app อื่น| จำนวนคน| รองรับแพลทฟร์อม|
-| ------------- |:-----:| :----:|:----:| :----:|:----:| :-----:|:-----:|
+| :-------------: |:-----:| :----:|:----:| :----:|:----:| :-----:|:-----:|
 | NOTION | :heavy_check_mark:| :x:| test | test  | test | test  | test |
 | ASANA  | สูง | ง่าย  | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | มาก  | PC/MOBILE|
 | REDMINE| test | test  | test | test  | test | test  | test |
 | TRELLO | test | test  | test | test  | test | test  | test |
+| Git PROJECT | ฟรี | ง่าย | :heavy_check_mark: | :x: | :x: | มาก | PC
