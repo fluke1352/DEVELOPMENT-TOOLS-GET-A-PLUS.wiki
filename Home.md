@@ -6,3 +6,4 @@
 |รูปสมาชิกกลุ่ม|ชื่อสมาชิกกลุ่ม|
 |:----:|:----:|
 |<img align="left"  width="100px" src="https://media.discordapp.net/attachments/804035716156883004/931906189577580564/2020_02_26_21_14_Office_Lens.jpg" />|นายจิรายุ ทับทิมทอง รหัสนักศึกษา 62070032|
+|<img align="left"  width="100px" src="https://cdn.discordapp.com/attachments/783315566965293056/931909198894207026/62070035.jpg" />|นายจิรายุทธ ดอกกะฐิน รหัสนักศึกษา 62070035|
