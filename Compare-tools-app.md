@@ -19,6 +19,6 @@ main
 | Tools| งบประมาณ| ใช้งานยาก| รองรับกรทำงานแบบวงรอบ| ระบบฟิดแบค| intication app อื่น| จำนวนคน| รองรับแพลทฟร์อม|
 | ------------- |:-----:| :----:|:----:| :----:|:----:| :-----:|:-----:|
 | NOTION | :heavy_check_mark:| :x:| test | test  | test | test  | test |
-| ASANA  | test | test  | test | test  | test | test  | test |
+| ASANA  | สูง | ง่าย  | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | มาก  | PC/MOBILE|
 | REDMINE| test | test  | test | test  | test | test  | test |
 | TRELLO | test | test  | test | test  | test | test  | test |
