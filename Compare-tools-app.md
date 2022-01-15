@@ -11,7 +11,8 @@
 เป็นเพลตฟลอม tools ช่วยในการจัดการโปรเจค ที่มีทั้งบนpcและ มือถือ เป็นapplicationที่ใช้ง่ายและเรียนรู้ในการใช้ได้เร็ว มีฟีเจอร์หลากหลายเละ เมื่อสร้างโปรเจคยังมีtemplate ให้และ รองรับการทำงานแบบวงรอบและ ยังสามารถใช้โปรแกรมอื่นร่วมด้วยได้intregation เช่น mstearm adobe creative could slack microsoft office365 googledrive เป็นต้น แต่ฟีเจอร์ส่วนมากนั้นตต้องใช้ค่าใช้จ่าย แบบ Premium $10.99 และแบบ Business $24.99 เมื่อสมัครแบบพรีเมี่ยมจะสามารถรับคนเข้าโปรเจคได้ไม่จำกัดรวมไปถึงการทำFormsด้วบ
 
 ### รูปตัวอย่างการใช้งาน
-<img width=800 src=".........................">
+<img width=800 src="https://media.discordapp.net/attachments/804035716156883004/931916207089655848/unknown.png?width=1249&height=669">
+<img width=800 src="https://media.discordapp.net/attachments/804035716156883004/931916026415808513/unknown.png?width=1249&height=670">
 <br><a href="#top">Back to top</a>
 
 <h2 id="Trello">Trello</h2> :clipboard:
