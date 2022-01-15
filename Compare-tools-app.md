@@ -6,6 +6,7 @@
 | [REDMINE](#REDMINE) | ต่ำ | ยาก | :heavy_check_mark: | :heavy_check_mark: | :x: | ไม่จำกัด | WEBSITE |
 | [TRELLO](#TRELLO)| ปานกลาง | ง่าย | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | ไม่จำกัด  | PC/MOBILE/WEBSITE|
 | [Git PROJECT](#Git)| ฟรี | ง่าย | :heavy_check_mark: | :x: | :x: | มาก | PC/WEBSITE
+
 จากตรางเปลียบเทียบกลุ่มเราจึงเลือกNOTIONเพราะราคาถูกใช้งานง่าน มีฟีเจอร์และเท็มเพลตที่ฟรีให้เลือกใช้มากมายและ สมาชิกในกลุ่มส่วนใหญ่เคยใช้มาก่อน
 
 <h2 id="ASANA">ASANA</h2> :clipboard:
