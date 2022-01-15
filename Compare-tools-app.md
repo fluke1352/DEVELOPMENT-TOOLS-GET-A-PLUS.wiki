@@ -22,4 +22,4 @@ main
 | ASANA  | สูง | ง่าย  | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | มาก  | PC/MOBILE|
 | REDMINE| test | test  | test | test  | test | test  | test |
 | TRELLO | ปานกลาง | ง่าย | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | ไม่จำกัด  | PC/MOBILE/WEBSITE|
-| Git PROJECT | ฟรี | ง่าย | :heavy_check_mark: | :x: | :x: | มาก | PC
+| Git PROJECT | ฟรี | ง่าย | :heavy_check_mark: | :x: | :x: | มาก | PC/WEBSITE
