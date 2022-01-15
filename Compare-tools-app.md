@@ -9,7 +9,7 @@ main
 
 ## Notion :clipboard:
 เป็นซอฟต์แวร์ที่อยู่บน pc และ application ที่มีการแนะนำและสามารถเรียนรู้ได้เร็วเพราะมีการเขียนชื่อหัวข้อที่ชัดเจนและมีฟีเจอร์หลากหลาย มีอินเตอร์เฟสที่ใช้งานง่ายจัดเรียงได้ง่าย
-มี intregation app เช่น googledrive googlemaps github codepen จากการได้ทดลองใช้งาน มีความง่ายในการใช้งานเป็นอย่างมาก และะรองรับการทำงานแบบวงรอบ Personal Pro Plan $5 ต่อเดือน, Team Plan $10 ต่อคนต่อเดือน, Enterprise Plan $25 per ต่อคนต่อเดือน
+มี intregation app เช่น googledrive googlemaps github codepen จากการได้ทดลองใช้งาน มีความง่ายในการใช้งานเป็นอย่างมาก และะรองรับการทำงานแบบวงรอบ Personal Pro Plan $4 ต่อเดือน, Team Plan $8 ต่อคนต่อเดือน, Enterprise Plan $25 per ต่อคนต่อเดือน
 
 ## Git Project :clipboard:
 เป็นตัวช่วยจัดการงานแบบ kanban ซึ่งมีอยู่ใน github อยู่แล้วแต่ github projects board จะมีแค่บน PCลักษณะการทำงานเข้าใจง่ายเพราะก็เหมือนกับ kanban app ตัวอื่นๆ สามารถทำ automation ได้โดยอิงจากการ pull request และ issue สำหรับการป้อนข้อมูลจะใช้ markdown โดยที่ผู้ใช้จะต้องเขียน markdown เป็นเพราะไม่มีตัวพรีวิวผลลัพธ์markdownให้ดู รองรับการทำงานแบบวงรอบแต่ก็มีความสามารถในการปรับแต่งลักษณะบอร์ดที่น้อย ด้านการทำงานร่วมกับsoftware อื่นๆถ้าเฉพาะตัว projects จะไม่มีตรงนี้( อ้างอิงจาก github docs ) สำหรับด้านค่าใช้จ่ายเฉพาะฟีเจอร์ git projects จะไม่มีค่าใช้จ่ายใดๆ
@@ -18,7 +18,7 @@ main
 ## ตารางเปรียบเทียบ :card_file_box:
 | Tools| งบประมาณ| ใช้งานยาก| รองรับกรทำงานแบบวงรอบ| ระบบฟิดแบค| intication app อื่น| จำนวนคน| รองรับแพลทฟร์อม|
 | :-------------: |:-----:| :----:|:----:| :----:|:----:| :-----:|:-----:|
-| NOTION | :heavy_check_mark:| :x:| test | test  | test | test  | test |
+| NOTION | :heavy_check_mark:| :x:| :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | ไม่จำกัด  | PC/MOBILE/WEBSITE |
 | ASANA  | สูง | ง่าย  | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | มาก  | PC/MOBILE|
 | REDMINE| test | test  | test | test  | test | test  | test |
 | TRELLO | ปานกลาง | ง่าย | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | ไม่จำกัด  | PC/MOBILE/WEBSITE|
