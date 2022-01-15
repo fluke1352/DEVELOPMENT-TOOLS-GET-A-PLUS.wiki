@@ -1,6 +1,6 @@
-[Go to Compare Tools](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/test01)
+[Go to Compare Tools](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Compare-tools-app)
 <br>
-[Go to Requirement](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/test02)
+[Go to Requirement](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Requirement)
 
 ## MEMBER:
 |รูปสมาชิกกลุ่ม|ชื่อสมาชิกกลุ่ม|
