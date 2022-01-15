@@ -8,8 +8,7 @@
 | [Git PROJECT](#Git)| ฟรี | ง่าย | :heavy_check_mark: | :x: | :x: | มาก | PC/WEBSITE
 
 ## สรุป
-<img width=500 src="https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2020/05/eyecatch_notion.png" margin-left: auto;
-  margin-right: auto;><br>
+<img width=500 margin-left: auto margin-right: auto src="https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2020/05/eyecatch_notion.png" ><br>
 &nbsp; จากตารางเปลียบเทียบกลุ่มเราจึงเลือกใช้ NOTION เพราะราคาเหมาะกับนักศึกษา ใช้งานง่าย มีฟีเจอร์และเทมเพลตที่ฟรีให้เลือกใช้มากมาย และสมาชิกในกลุ่มส่วนใหญ่เคยใช้มาก่อน
 
 
