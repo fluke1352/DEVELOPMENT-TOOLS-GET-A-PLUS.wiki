@@ -18,7 +18,7 @@ main
 ## ตารางเปรียบเทียบ :card_file_box:
 | Tools| งบประมาณ| ใช้งานยาก| รองรับกรทำงานแบบวงรอบ| ระบบฟิดแบค| intication app อื่น| จำนวนคน| รองรับแพลทฟร์อม|
 | :-------------: |:-----:| :----:|:----:| :----:|:----:| :-----:|:-----:|
-| NOTION | :heavy_check_mark:| :x:| :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | ไม่จำกัด  | PC/MOBILE/WEBSITE |
+| NOTION | ต่ำ | :x:| :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | ไม่จำกัด  | PC/MOBILE/WEBSITE |
 | ASANA  | สูง | ง่าย  | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | มาก  | PC/MOBILE|
 | REDMINE| test | test  | test | test  | test | test  | test |
 | TRELLO | ปานกลาง | ง่าย | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: | ไม่จำกัด  | PC/MOBILE/WEBSITE|
