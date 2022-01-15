@@ -8,6 +8,7 @@
 | [Git PROJECT](#Git)| ฟรี | ง่าย | :heavy_check_mark: | :x: | :x: | มาก | PC/WEBSITE
 
 สรุป: จากตรางเปลียบเทียบกลุ่มเราจึงเลือกNOTIONเพราะราคาถูกใช้งานง่าน มีฟีเจอร์และ เท็มเพลตที่ฟรีให้เลือกใช้มากมายและ สมาชิกในกลุ่มส่วนใหญ่เคยใช้มาก่อน
+<img width=800 src="https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2020/05/eyecatch_notion.png">
 
 <h2 id="ASANA">ASANA</h2> :clipboard:
 เป็นเพลตฟลอม tools ช่วยในการจัดการโปรเจค ที่มีทั้งบนpcและ มือถือ เป็นapplicationที่ใช้ง่ายและเรียนรู้ในการใช้ได้เร็ว มีฟีเจอร์หลากหลายเละ เมื่อสร้างโปรเจคยังมีtemplate ให้และ รองรับการทำงานแบบวงรอบและ ยังสามารถใช้โปรแกรมอื่นร่วมด้วยได้intregation เช่น mstearm adobe creative could slack microsoft office365 googledrive เป็นต้น แต่ฟีเจอร์ส่วนมากนั้นตต้องใช้ค่าใช้จ่าย แบบ Premium $10.99 และแบบ Business $24.99 เมื่อสมัครแบบพรีเมี่ยมจะสามารถรับคนเข้าโปรเจคได้ไม่จำกัดรวมไปถึงการทำFormsด้วบ
