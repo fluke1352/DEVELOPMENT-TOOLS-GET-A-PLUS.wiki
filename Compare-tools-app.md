@@ -34,7 +34,7 @@
 เป็นตัวช่วยจัดการงานแบบ kanban ซึ่งมีอยู่ใน github อยู่แล้วแต่ github projects board จะมีแค่บน PCลักษณะการทำงานเข้าใจง่ายเพราะก็เหมือนกับ kanban app ตัวอื่นๆ สามารถทำ automation ได้โดยอิงจากการ pull request และ issue สำหรับการป้อนข้อมูลจะใช้ markdown โดยที่ผู้ใช้จะต้องเขียน markdown เป็นเพราะไม่มีตัวพรีวิวผลลัพธ์markdownให้ดู รองรับการทำงานแบบวงรอบแต่ก็มีความสามารถในการปรับแต่งลักษณะบอร์ดที่น้อย ด้านการทำงานร่วมกับsoftware อื่นๆถ้าเฉพาะตัว projects จะไม่มีตรงนี้( อ้างอิงจาก github docs ) สำหรับด้านค่าใช้จ่ายเฉพาะฟีเจอร์ git projects จะไม่มีค่าใช้จ่ายใดๆ
 
 ### รูปตัวอย่างการใช้งาน
-<img width=800 src=".........................">
+<img width=800 src="https://cdn.discordapp.com/attachments/914151257143410690/931915317708468314/unknown.png">
 <br><a href="#top">Back to top</a>
 
 <h2 id="REDMINE">REDMINE</h2> :clipboard:
