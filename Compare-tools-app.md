@@ -19,7 +19,6 @@
 สามารถใช้งานได้ทั้งแบบ $5 $10 และฟรี แต่มีข้อจำกัดฟีเจอร์บางอย่าง เช่นการทำงานที่มี Board(กระดานโปรเจค) ได้แค่ 10 กระดาน หรือขนาดไฟล์งานที่แปะใน Card(งาน) กำหนดห้ามเกิน 10 MB Trello รองรับกรทำงานแบบวงรอบ สามารถใช้งานร่วมกับ Slack แต่ Google Calendar or Drive ต้องจ่ายเพิ่ม อีกทั้งรองรับแพลตฟอร์มทั้ง Application PC Mobile และ  Website
 
 ### รูปตัวอย่างการใช้งาน
-<img width=800 src="https://cdn.ciroapp.com/wp-content/uploads/2021/05/Trello-logo.png?strip=all&amp;lossy=1&amp;ssl=1">
 <img width=800 src="https://images.ctfassets.net/rz1oowkt5gyp/4kCNudjaBYj90CGgG7Lict/cbafa67336b2007278f50d99ceabfb22/Boards_2x.png">
 <br><a href="#top">Back to top</a>
 
