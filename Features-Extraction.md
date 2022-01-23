@@ -14,9 +14,8 @@
 ### Technical (Database)  
 ![Database](https://cdn.discordapp.com/attachments/686119492723802132/934723491691921468/unknown.png)
 ## MOCKUP
-<img width="500px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%203D.png" />
-
-### Pages
-- Main-Page
-- Select-Page
-- Room-Page
+Image | Name Page | Page Description
+--- | --- | --- 
+<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%201.png" />| Main Page | หน้าต่างหลักของ Web ที่จะแสดงหน้าเกมต่างๆให้ User เลือกเกมที่ต้องการจะหาเพื่อนเล่น
+<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%202.png" />| Select Page | หน้าสำหรับ 
+<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%203.png" />| Room Page | หน้าสำหรับ 
