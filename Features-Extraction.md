@@ -3,7 +3,7 @@
 ### USER FLOW
 ![USER FLOW](https://media.discordapp.net/attachments/804035716156883004/934718090460151819/unknown.png)
 ### UI FLOW
-![UI FLOW](https://cdn.discordapp.com/attachments/933341907982102590/934737123087638578/unknown.png)
+![UI FLOW](https://cdn.discordapp.com/attachments/933341907982102590/934771170866249798/unknown.png)
 ### Acceptance Test
 ![Acceptance Test Design](https://cdn.discordapp.com/attachments/914151257143410690/934728601067220992/unknown.png)  
 [Google sheet link](https://docs.google.com/spreadsheets/d/1uUjQ0y9ZH751BayWWJTFuyvADfpl9Xtlk5C6TAhLQEM/edit#gid=0)
