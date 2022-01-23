@@ -1,1 +1,1 @@
-[Requirement](https://media.discordapp.net/attachments/804035716156883004/934735879816216586/unknown.png)
+![Requirement](https://media.discordapp.net/attachments/804035716156883004/934735879816216586/unknown.png)
