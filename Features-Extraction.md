@@ -1,4 +1,5 @@
 ## Main Feature: เลือกเกมที่ต้องการหาเพื่อนเล่น
+
 ### USER FLOW
 ![USER FLOW](https://media.discordapp.net/attachments/804035716156883004/934718090460151819/unknown.png)
 ### UI FLOW
@@ -15,7 +16,7 @@
 ![Database](https://cdn.discordapp.com/attachments/686119492723802132/934723491691921468/unknown.png)
 ## MOCKUP
 Image | Name Page | Page Description
----- | -- | - 
+---- | ------- | --------- 
 <img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%201.png" />| Main Page | หน้าต่างหลักของ Web ที่จะแสดงหน้าเกมต่างๆให้ User เลือกเกมที่ต้องการจะหาเพื่อนเล่น
 <img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%202.png" />| Select Page | หน้าสำหรับเลือกห้องที่ต้องการจะเข้าไปพูดคุยและเล่นเกมด้วยกัน โดยจะแสดงรายการห้องที่มีอยู่และสามารถเพิ่มห้องใหม่ได้ตามต้องการ
 <img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%203.png" />| Room Page | หน้าต่างภายในห้องพูดคุยโดยจะแสดงรายชื่่อคนที่อยู่ภายในห้อง อีกทั้งมีปุ่มปิดไมค์โครโฟนและปุ่มสำหรับกดออกจากห้อง
