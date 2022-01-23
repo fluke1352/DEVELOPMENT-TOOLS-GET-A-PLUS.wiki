@@ -17,5 +17,5 @@
 Image | Name Page | Page Description
 ---- | -- | - 
 <img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%201.png" />| Main Page | หน้าต่างหลักของ Web ที่จะแสดงหน้าเกมต่างๆให้ User เลือกเกมที่ต้องการจะหาเพื่อนเล่น
-<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%202.png" />| Select Page | หน้าสำหรับ 
-<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%203.png" />| Room Page | หน้าสำหรับ 
+<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%202.png" />| Select Page | หน้าสำหรับเลือกห้องที่ต้องการจะเข้าไปพูดคุยและเล่นเกมด้วยกัน โดยจะแสดงรายการห้องที่มีอยู่และสามารถเพิ่มห้องใหม่ได้ตามต้องการ
+<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%203.png" />| Room Page | หน้าต่างภายในห้องพูดคุยโดยจะแสดงรายชื่่อคนที่อยู่ภายในห้อง อีกทั้งมีปุ่มปิดไมค์โครโฟนและปุ่มสำหรับกดออกจากห้อง
