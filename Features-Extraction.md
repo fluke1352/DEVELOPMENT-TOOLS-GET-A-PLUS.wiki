@@ -4,7 +4,7 @@
 ### UI FLOW
 ![UI FLOW](https://media.discordapp.net/attachments/804035716156883004/934721048048468018/unknown.png)
 ### Acceptance Test
-![Acceptance Test Design](https://cdn.discordapp.com/attachments/914151257143410690/934726319428763688/unknown.png)  
+![Acceptance Test Design](https://cdn.discordapp.com/attachments/914151257143410690/934728323060355122/unknown.png)  
 [Google sheet link](https://docs.google.com/spreadsheets/d/1uUjQ0y9ZH751BayWWJTFuyvADfpl9Xtlk5C6TAhLQEM/edit#gid=0)
 ![Acceptance Test](https://media.discordapp.net/attachments/804035716156883004/934721851706458182/unknown.png)
 ### Technical (Frontend)  
