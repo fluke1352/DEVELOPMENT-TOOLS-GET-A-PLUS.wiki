@@ -13,3 +13,4 @@
 ![Backend](https://media.discordapp.net/attachments/686119492723802132/934720681038479441/unknown.png)
 ### Technical (Database)  
 ![Database](https://cdn.discordapp.com/attachments/686119492723802132/934723491691921468/unknown.png)
+## MOCKUP
