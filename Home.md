@@ -5,7 +5,7 @@
 [Go to Features-Extraction](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Features-Extraction)
 ### Week Test
 + w
-  + w
+  + w :smiley:
 
 
 
