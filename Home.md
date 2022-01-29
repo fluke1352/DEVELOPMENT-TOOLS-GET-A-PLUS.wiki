@@ -8,23 +8,23 @@
   + UI Flow
   + Acceptance Test
   + Technical
-    -Front End
-    -Back End
-    -Database
+    + Front End
+    + Back End
+    + Database
 + Flow 2
   + UI Flow
   + Acceptance Test
   + Technical
-    -Front End
-    -Back End
-    -Database
+    + Front End
+    + Back End
+    + Database
 + Flow 3
   + UI Flow
   + Acceptance Test
   + Technical
-    -Front End
-    -Back End
-    -Database
+    + Front End
+    + Back End
+    + Database
 
 
 
