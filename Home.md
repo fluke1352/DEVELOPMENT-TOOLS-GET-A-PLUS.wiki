@@ -3,9 +3,28 @@
 [Go to Requirement](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Requirement)
 <br>
 [Go to Features-Extraction](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Features-Extraction)
-### Week Test
-+ w
-  + w :smiley:
+### Week 2
++ Flow 1
+  + UI Flow
+  + Acceptance Test
+  + Technical
+    -Front End
+    -Back End
+    -Database
++ Flow 2
+  + UI Flow
+  + Acceptance Test
+  + Technical
+    -Front End
+    -Back End
+    -Database
++ Flow 3
+  + UI Flow
+  + Acceptance Test
+  + Technical
+    -Front End
+    -Back End
+    -Database
 
 
 
