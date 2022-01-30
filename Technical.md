@@ -1,3 +1,31 @@
+## Fontend
+
+### 	:video_game: Main Page  
+1.ออกแบบโดยใช้โปรเเกรม `Figma` โดยจะออกแบบโดยจะมีส่วนแสดงเกมและช่องค้นหา โดยจะมีComponentทั้งหมด 3 Componentโดยจะมี  
+* `TopBar`<br>  
+![TopBar](https://cdn.discordapp.com/attachments/804035716156883004/937254261568466974/unknown.png)<br/>  
+* `SearchBar`<br>  
+![SearchBar](https://cdn.discordapp.com/attachments/804035716156883004/937254723164184606/unknown.png)<br/>  
+* `CardShowGame`<br>  
+![CardShowGame](https://cdn.discordapp.com/attachments/804035716156883004/937255852090458112/unknown.png)<br/>  
+
+
+2.เขียนcodeโดยใช้ภาษา Javascript และ HTML โดยใช้fram work : `Next.js`  
+3.โดยจะTestเรื่องการค้นหาเกมและเลือกเกมที่เเสดง  
+4.การDeploy จะใช้เว็บ `vercel`  
+
+### 	:speech_balloon: Select Game Page  
+1.ออกแบบโดยใช้โปรเเกรม `Figma` โดยจะออกแบบโดยจะมีส่วนแสดงห้องทั้งหมดของเกมนั้นๆและมีส่วนกดเพื่อสร้างห้องโดยจะมีComponentทั้งหมด 3 Componentโดยจะมี  
+* `GameDetail`<br>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937257868619550720/unknown.png)<br/>
+* `AddNewRoom`<br>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937257993475608616/unknown.png)<br/>
+* `RoomDetail`<br>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937258025243262997/unknown.png)<br/>
+2.เขียนcodeโดยใช้ภาษา Javascript และ HTML โดยใช้fram work : `Next.js`  
+3.โดยจะTestเรื่องการเข้าห้องที่เลือกทั่งแบบPublicและ Private  
+4.การDeploy จะใช้เว็บ `vercel` 
+
 ## Backend
 
 ### 🔗 Design API 
