@@ -1,13 +1,13 @@
 ## Backend
 
-## 🔗 Design API 
+### 🔗 Design API 
 * ออกแบบ API ทั้ง Route และรูปแบบ Response ที่จะส่งกลับ
 * API ที่จะออกแบบจะประกอบด้วย
     * Game list API ใช้ในหน้าการแสดงลิสต์เกม
     * Room list API ใช้ในการแสดงลิสต์ห้องรวมถึงจำนวนคนที่อยู่ในห้อง
     * Voice Room list API ใช้ในการแสดงผลหน้า voice chat รวมถึงใช้เชื่อมต่อ socket.io ด้วย
 
-## รายละเอียดของ API 
+### รายละเอียดของ API 
 
 ### 🎮 Game lists API
 
@@ -79,17 +79,17 @@
 </tr>
 </table>
 
-## 🧑‍💻 Development
+### 🧑‍💻 Development
 - [ ] Connect to Mongo Database 
 - [ ] Coding Rest API Part 
 - [ ] Coding Socket Part 
 
-## 🧪 Test
+### 🧪 Test
 - [ ] API Testing with Postman
 - [ ] Intregate Testing with jest
 - [ ] Unit Testing with jest
 
-## 🐋 Deploy
+### 🐋 Deploy
 - [ ] Deploy on heroku
 
 <br>
