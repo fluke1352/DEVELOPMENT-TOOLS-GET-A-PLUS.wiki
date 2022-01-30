@@ -7,7 +7,7 @@
 * `SearchBar`<br>  
 ![SearchBar](https://cdn.discordapp.com/attachments/804035716156883004/937254723164184606/unknown.png)<br/>  
 * `CardShowGame`<br>  
-![CardShowGame](https://cdn.discordapp.com/attachments/804035716156883004/937255852090458112/unknown.png)<br/>  
+![CardShowGame](https://cdn.discordapp.com/attachments/804035716156883004/937281831181623296/unknown.png)<br/>  
 
 
 2.เขียนcodeโดยใช้ภาษา Javascript และ HTML โดยใช้fram work : `Next.js`  
@@ -17,7 +17,7 @@
 ### 	:speech_balloon: Select Game Page  
 1.ออกแบบโดยใช้โปรเเกรม `Figma` โดยจะออกแบบโดยจะมีส่วนแสดงห้องทั้งหมดของเกมนั้นๆและมีส่วนกดเพื่อสร้างห้องโดยจะมีComponentทั้งหมด 3 Componentโดยจะมี  
 * `GameDetail`<br>
-![](https://cdn.discordapp.com/attachments/804035716156883004/937257868619550720/unknown.png)<br/>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937281095211311144/unknown.png)<br/>
 * `AddNewRoom`<br>
 ![](https://cdn.discordapp.com/attachments/804035716156883004/937257993475608616/unknown.png)<br/>
 * `RoomDetail`<br>
@@ -32,7 +32,7 @@
 * `Member_name`<br>
 ![](https://cdn.discordapp.com/attachments/804035716156883004/937259074481963008/unknown.png)<br/>
 * `Team_Member`<br>
-![](https://cdn.discordapp.com/attachments/804035716156883004/937259658853351444/unknown.png)<br/>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937281307002683403/unknown.png)<br/>
 2.เขียนcodeโดยใช้ภาษา Javascript และ HTML โดยใช้fram work : `Next.js`  
 3.โดยจะTestส่วนติดต่อผู้เล่นคนอื่น  
 4.การDeploy จะใช้เว็บ `vercel`  
@@ -42,7 +42,7 @@
 * `Input Message`<br>
 ![](https://cdn.discordapp.com/attachments/804035716156883004/937256192005267486/unknown.png)<br/>  
 * `Message`<br>
-![](https://cdn.discordapp.com/attachments/804035716156883004/937256268387713074/unknown.png)<br/>    
+![](https://cdn.discordapp.com/attachments/804035716156883004/937281689670012948/unknown.png)<br/>    
 2.เขียนcodeโดยใช้ภาษา Javascript และ HTML โดยใช้fram work : `Next.js`  
 3.การTestจะเกี่ยวกับเรื่องการส่งข้อความ  
 4.การDeploy จะใช้เว็บ `vercel`  
