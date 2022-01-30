@@ -1,4 +1,16 @@
-# Flow 3 : Create Voice Chat Room
+## User Frow
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/User-Flow-3.png">
+<br>
+
+### 1. หน้าหลัก `Main Page`
+เป็นหน้าที่จะแสดงหน้าเกมทั้งหมดที่สามารถสร้างห้องได้ `ผู้ใช้ต้องทำการเลือกเกมสร้าง`
+
+### 2. หน้าแสดงห้องแชด `Select Page`
+เป็นหน้าที่จะแสดงห้องทั้งหมดของเกมที่ผู้ใช้เลือก โดยจะมีข้อมูล `ชื่อห้อง` `จำนวนคน` `ชื่อของคนที่อยู่ในห้อง`
+<b>ผู้ใช้ต้องทำการกดปุ่ม + เพื่อสร้างห้อง</b>
+
+### 3. หน้าแสดงห้องแชด `Select Page (Modal Create)`
+เมื่อ User กดปุ่มจะแสดง Modal สำหรับสร้างห้อง โดยต้องใช้ข้อมูล `ชื่อห้อง`
 
 # Acceptance Test
 
