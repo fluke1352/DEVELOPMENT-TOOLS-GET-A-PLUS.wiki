@@ -14,9 +14,12 @@
 ![Backend](https://media.discordapp.net/attachments/686119492723802132/934720681038479441/unknown.png)
 ### Technical (Database)  
 ![Database](https://cdn.discordapp.com/attachments/686119492723802132/934723491691921468/unknown.png)
+
 ## MOCKUP
-Image |Name Page| Page Description
+Image Preview |Name Page| Description
 ---- | :-------: | --------- 
-<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%201.png" />| Main Page | หน้าต่างหลักของ Web ที่จะแสดงหน้าเกมต่างๆ<br>ให้ User เลือกเกมที่ต้องการจะหาเพื่อนเล่น
-<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%202.png" />| Select Page | หน้าสำหรับเลือกห้องที่ต้องการจะเข้าไปพูดคุยและเล่นเกมด้วยกัน<br>โดยจะแสดงรายการห้องที่มีอยู่และสามารถเพิ่มห้องใหม่ได้ตามต้องการ
-<img width="300px" src="https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/blob/main/Assets/Mockup%20Page%203.png" />| Room Page | หน้าต่างภายในห้องพูดคุยโดยจะแสดงรายชื่่อคนที่อยู่ภายในห้อง<br>มีปุ่มปิดไมค์โครโฟนและปุ่มสำหรับกดออกจากห้อง
+<img width="600px" src="https://media.discordapp.net/attachments/933341907982102590/937286687598444614/unknown.png?width=949&height=676" />| Select Game Page | หน้าต่างหลักของ Web ที่จะแสดงหน้าเกมต่างๆ<br>ให้ User เลือกเกมที่ต้องการจะหาเพื่อนเล่น
+<img width="600px" src="https://media.discordapp.net/attachments/933341907982102590/937287772505518120/unknown.png?width=949&height=676" />| Global chat | หน้าสำหรับไว้พิมพ์แชทพูดคุยกับคนภายในแพลตฟอร์มนี้ เพื่อทำความรู้จัก ชวนเล่นเกม แลกเปลี่ยนความคิดเห็น
+<img width="600px" src="https://media.discordapp.net/attachments/933341907982102590/937290198742601749/unknown.png?width=938&height=676" />| All Room Page | หน้าสำหรับเลือกห้องที่ต้องการจะเข้าไปพูดคุยและเล่นเกมด้วยกัน<br>โดยจะแสดงรายการห้องที่มีอยู่และสามารถเพิ่มห้องใหม่ได้ตามต้องการ
+<img width="600px" src="https://media.discordapp.net/attachments/933341907982102590/937293594010722334/unknown.png?width=938&height=676" />| Create New Room | หน้าต่างสำหรับการสร้างห้องพูดคุยขึ้นมาใหม่ สามารถกำหนดชื่อและจำนวนคนภายในห้องนั้น ๆ ได้
+<img width="600px" src="https://media.discordapp.net/attachments/933341907982102590/937290358864375838/unknown.png?width=938&height=676" />| Room Page | หน้าต่างภายในห้องพูดคุยโดยจะแสดงรายชื่่อคนที่อยู่ภายในห้อง<br>มีปุ่มปิดไมค์โครโฟนและปุ่มสำหรับกดออกจากห้อง
