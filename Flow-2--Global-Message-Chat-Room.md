@@ -1,4 +1,12 @@
-# Flow 2 : Global Message Chat Room
+## User Flow
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/User-Flow-2.png">
+<br>
+
+### 1. หน้าหลัก `Main Page`
+เป็นหน้าที่จะแสดงหน้าเกมทั้งหมดที่สามารถสร้างห้องได้ และมี Navigate ให้ผู้ใช้สามารถ ไปหน้าอื่นได้ `ผู้ใช้ต้องทำการเลือก Navigate ขอห้องแชด`
+
+### 2. หน้าห้องแชด `Chat Page`
+จะแสดงแชดการสนทานต่างๆ ของ User ใน Webside โดยมีข้อมูล `เวลา` `ชื่อ` `ข้อความ`
 
 # Acceptance Test
 
