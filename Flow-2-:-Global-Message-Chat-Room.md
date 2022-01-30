@@ -1,6 +1,6 @@
 # Flow 2 : Global Message Chat Room
 
-# Acceptance Test ห้องแชตโลก
+# Acceptance Test
 
 | Case No. | Case Name | Case description | Input | Expected result | Test result |
 | :--: | :----: | :-------:  | :----: | :-----: | :--: |
