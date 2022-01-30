@@ -5,26 +5,21 @@
 [Go to Features-Extraction](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Features-Extraction)
 ### Week 2
 + Flow 1
+  + User Flow
   + UI Flow
   + Acceptance Test
-  + Technical
-    + Front End
-    + Back End
-    + Database
 + Flow 2
+  + User Flow
   + UI Flow
   + Acceptance Test
-  + Technical
-    + Front End
-    + Back End
-    + Database
 + Flow 3
+  + User Flow
   + UI Flow
   + Acceptance Test
-  + Technical
-    + Front End
-    + Back End
-    + Database
++ Technical
+  + Front End
+  + Back End
+  + Database
 
 
 
