@@ -25,6 +25,17 @@
 2.เขียนcodeโดยใช้ภาษา Javascript และ HTML โดยใช้fram work : `Next.js`  
 3.โดยจะTestเรื่องการเข้าห้องที่เลือกทั่งแบบPublicและ Private  
 4.การDeploy จะใช้เว็บ `vercel` 
+### 	:busts_in_silhouette: Room Page  
+1.ออกแบบโดยใช้โปรเเกรม `Figma` โดยจะออกแบบโดยจะมีส่วนแสดงผู้เล่นทั้งหมดในห้องนั้นๆและมีส่วนติดต่อผู้เล่นคนอื่น โดยจะมีComponentทั้งหมด 3 Componentโดยจะมี  
+* `Mic`<br>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937258965799153694/unknown.png)<br/>
+* `Member_name`<br>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937259074481963008/unknown.png)<br/>
+* `Team_Member`<br>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937259658853351444/unknown.png)<br/>
+2.เขียนcodeโดยใช้ภาษา Javascript และ HTML โดยใช้fram work : `Next.js`  
+3.โดยจะTestส่วนติดต่อผู้เล่นคนอื่น  
+4.การDeploy จะใช้เว็บ `vercel`  
 
 ## Backend
 
