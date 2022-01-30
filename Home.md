@@ -39,12 +39,12 @@
 * `develop` เป็นbranchที่เป็นก่อนขึ้นmain
 
 ## Work Process
-1.`Fork repository` จากหน้าหลักมาใน repository ของสมาชิกแต่ละบุคคล
-2.`Clone repository` จาก github ลงเครื่องคอมพิวเตอร์ของแต่ละบุคคล และทำการแก้ไขโค้ดหรือเพิ่มโค้ดตามความต้องการ
-2.`Push` โค้ดที่ทำการแก้ไขแล้วลง github
-4.`Pull request` ไปที่ repository หลักและทำการขออนุญาตเพื่อเข้าไปใน repository หลัก
-5.Reviewer ทำการรีวิว pull request และทำการ merge
-6.หาก Reviewer ไม่สามารถให้ผ่านต้องมีการ request change เพื่อนำกลับไปแก้ไข
+1.`Fork repository` จากหน้าหลักมาใน repository ของสมาชิกแต่ละบุคคล  
+2.`Clone repository` จาก github ลงเครื่องคอมพิวเตอร์ของแต่ละบุคคล และทำการแก้ไขโค้ดหรือเพิ่มโค้ดตามความต้องการ  
+2.`Push` โค้ดที่ทำการแก้ไขแล้วลง github  
+4.`Pull request` ไปที่ repository หลักและทำการขออนุญาตเพื่อเข้าไปใน repository หลัก  
+5.Reviewer ทำการรีวิว pull request และทำการ merge  
+6.หาก Reviewer ไม่สามารถให้ผ่านต้องมีการ request change เพื่อนำกลับไปแก้ไข  
 
 ## MEMBER
 |รูปสมาชิกกลุ่ม|ชื่อสมาชิกกลุ่ม|รูปสมาชิกกลุ่ม|ชื่อสมาชิกกลุ่ม|
