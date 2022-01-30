@@ -50,7 +50,7 @@
 ### :door: Create Chat room  
 1.ออกแบบโดยใช้โปรแกรม `Figma` โดยจะออกแบบโดยจะมีปุ่มกดเพิ่มห้องและสามารถกรอกรายระเอียดของห้องนั้นๆได้โดยรายระเอียดจะมีชื่อห้องและไอดีในเกม โดยจะมีComponentทั้งหมด 1 Componentโดยจะมี  
 * `CreratePop`<br>
-![](https://cdn.discordapp.com/attachments/804035716156883004/937260308626550794/unknown.png)<br> 
+![](https://media.discordapp.net/attachments/645996845457211452/937295977042300988/unknown.png?width=600&height=500)<br> 
 2.เขียนcodeโดยใช้ภาษา Javascript และ HTML โดยใช้fram work : `Next.js`  
 3.การTestจะเกี่ยวกับเรื่อการเเสดงผลของห้อง  
 4.การDeploy จะใช้เว็บ `vercel`  
