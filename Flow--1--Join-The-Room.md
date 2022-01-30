@@ -12,6 +12,35 @@
 ### 3. หน้าห้องสำหรับสนทนา `Room Page`
 หน้านี้จะแสดงชื่อผู้ใช้ทั้งหมดที่อยู่ในห้อง โดยมีข้อมูล `สถานะของไมค์` `สถานะของเสียง` `จำนวนคนในห้อง` `ชื่อห้อง`
 
+## UI Flow
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Flow-1.png">
+
+### 1. Main Page
+
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Main-Page.png">
+
+ขั่นตอนใช้งาน
+1. User ต้องทำการกรอก `UserName`
+2. กดเลือกเกมที่ User ต้องการหาห้อง
+
+### 2. Select Page
+
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Select-Page.png">
+
+ขั่นตอนใช้งาน
+1. เลือกห้องแชดที่ต้องการ
+2. Click ที่ห้อง
+
+### 3. Room Page
+
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Room-Page.png">
+
+- ผู้ใช้สามารถกดเปิด ปิดไมค์ได้
+- ผู้ใช้สามารถกดเปิด ปิดเสียงของคนในห้องได้
+- ผู้ใช้สามารถกดออกห้องได้ แล้วจะไป
+
+ 
+
 # Acceptance Test
 
 | Case No. | Case Name | Case description | Input | Expected result | Test result |
