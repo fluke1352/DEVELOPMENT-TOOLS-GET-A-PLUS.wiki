@@ -1,6 +1,6 @@
 # Flow 1 : Join The Room
 
-## Acceptance Test
+# Acceptance Test
 
 | Case No. | Case Name | Case description | Input | Expected result | Test result |
 | :--: | :----: | :-------:  | :---: | :-----: | :--: |
