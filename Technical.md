@@ -1,4 +1,4 @@
-# Backend
+## Backend
 
 ## 🔗 Design API 
 * ออกแบบ API ทั้ง Route และรูปแบบ Response ที่จะส่งกลับ
@@ -91,3 +91,14 @@
 
 ## 🐋 Deploy
 - [ ] Deploy on heroku
+
+<br>
+
+## Database
+
+มีการเก็บข้อมูลโดยใช้ Database ในรูปแบบ NoSQL ซึ่งเลือกใช้ MongoDB เพื่อที่จะเก็บข้อมูลให้อยู่ในรูปแบบ JSON
+
+### 📂 Database `Games`<br>
+
+- มีการเข้าถึงข้อมูลเพียง <b> 1 Collection </b><br><br>
+  ![Database name](https://media.discordapp.net/attachments/933341907982102590/937065209678409738/unknown.png)<br><br>
