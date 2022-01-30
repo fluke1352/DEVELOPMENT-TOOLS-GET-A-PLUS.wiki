@@ -105,5 +105,51 @@
 
 ### 📋 Collection `Game_info`
 
-- Collection นี้ใช้สำหรับเก็บข้อมูลต่างๆ ของแต่ละเกม ได้แก่ img_url, game_id name, description <br><br>
+- Collection นี้ใช้สำหรับเก็บข้อมูลต่างๆ ของแต่ละเกม ได้แก่ img_url, game_id, name, description <br><br>
   ![Collection name](https://media.discordapp.net/attachments/933341907982102590/937065095148732456/unknown.png)<br><br>
+
+### 📝 Document จะมีการเก็บข้อมูลดังนี้
+
+- ข้อมูลที่เก็บอยู่ในแต่ละ Document จะถูกเรียกใช้โดยหน้า `Select game page` `All room page` ในรูปแบบ JSON
+
+
+<table width="500px">
+<tr>
+       <th>Field</th>
+       <th>Type</th>
+       <th>Description</th>
+       <th>JSON Syntax</th>
+</tr>
+<tr>
+       <td>img_url</td>
+       <td>String</td>
+       <td>ค่า url / source ของรูปภาพปกเกม</td>
+<td rowspan="4">
+<pre>
+{
+    img_url: "https://valorant-(1).jpg",
+    game_id: "1",
+    name : "Valorant",
+    description : "Valorant is a tactical shooting game."
+}
+</pre>
+</td>
+</tr>
+<tr>
+       <td>game_id</td>
+       <td>String</td>
+       <td>ID ของเกม</td>
+</tr>
+<tr>
+       <td>name</td>
+       <td>String</td>
+       <td>ชื่อเกม</td>
+</tr>
+<tr>
+       <td>description</td>
+       <td>String</td>
+       <td>คำอธิบายตัวเกม</td>
+</tr>
+</table>
+
+<br>
