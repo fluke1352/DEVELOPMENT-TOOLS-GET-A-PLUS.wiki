@@ -1,25 +1,14 @@
-[Go to Compare Tools](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Compare-tools-app)
-<br>
-[Go to Requirement](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Requirement)
-<br>
-[Go to Features-Extraction](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Features-Extraction)
+### Week 1
++ [Go to Compare Tools](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Compare-tools-app)<br>
++ [Go to Requirement](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Requirement)
 ### Week 2
-+ Flow 1
-  + User Flow
-  + UI Flow
-  + Acceptance Test
-+ Flow 2
-  + User Flow
-  + UI Flow
-  + Acceptance Test
-+ Flow 3
-  + User Flow
-  + UI Flow
-  + Acceptance Test
-+ Technical
-  + Front End
-  + Back End
-  + Database
++ [Go to Features-Extraction](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Features-Extraction)
+
+### Week 3
++ [Go to Flow 1](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Flow--1--Join-The-Room)
++ [Go to Flow 2](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Flow-2--Global-Message-Chat-Room)
++ [Go to Flow 3](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Flow-3--Create-Voice-Chat-Room)
++ [Go to Technical](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Flow-3--Create-Voice-Chat-Room)
 
 
 
