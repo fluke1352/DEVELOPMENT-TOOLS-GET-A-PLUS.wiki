@@ -37,6 +37,16 @@
 3.โดยจะTestส่วนติดต่อผู้เล่นคนอื่น  
 4.การDeploy จะใช้เว็บ `vercel`  
 
+### :earth_africa: World Chat Page  
+1.ออกแบบโดยใช้โปรเเกรม `Figma` โดยออกแบบโดยแชทจะอยู่ด้านข้างโดยผู้ใช้จะต้องกดปุ่มข้างๆเพื่อแสดงหน้า chat ขึ้นมา โดยจะมีComponentทั้งหมด 2 Componentโดยจะมี  
+* `Input Message`<br>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937256192005267486/unknown.png)<br/>  
+* `Message`<br>
+![](https://cdn.discordapp.com/attachments/804035716156883004/937256268387713074/unknown.png)<br/>    
+2.เขียนcodeโดยใช้ภาษา Javascript และ HTML โดยใช้fram work : `Next.js`  
+3.การTestจะเกี่ยวกับเรื่องการส่งข้อความ  
+4.การDeploy จะใช้เว็บ `vercel`  
+
 ## Backend
 
 ### 🔗 Design API 
