@@ -12,6 +12,31 @@
 ### 3. หน้าแสดงห้องแชด `Select Page (Modal Create)`
 เมื่อ User กดปุ่มจะแสดง Modal สำหรับสร้างห้อง โดยต้องใช้ข้อมูล `ชื่อห้อง`
 
+## UI Flow
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Flow-3.png">
+
+### 1. Main Page
+
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Main-Page.png">
+
+ขั่นตอนใช้งาน
+1. User ต้องทำการกรอก `UserName`
+2. กดเลือกเกมที่ User ต้องการสร้างห้อง
+
+### 2. Select Page
+
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Select-Page.png">
+
+ขั้นตอนใช้งาน
+1. กดปุ่ม `+`
+
+### 3. Room Page
+
+<img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Create-Page.png">
+
+ขั้นตอนใช้งาน
+1. กรอกชื่อของห้องที่จะสร้าง
+
 # Acceptance Test
 
 | Case No. | Case Name | Case description | Input | Expected result | Test result |
