@@ -162,7 +162,7 @@
 
 ### 📋 Collection `Game_info`
 
-- Collection นี้ใช้สำหรับเก็บข้อมูลต่างๆ ของแต่ละเกม ได้แก่ img_url, game_id, name, description <br><br>
+- Collection นี้ใช้สำหรับเก็บข้อมูลต่างๆ ของแต่ละเกมที่หน้าเว็บต้องเรียกใช้งาน<br><br>
   ![Collection name](https://media.discordapp.net/attachments/933341907982102590/937065095148732456/unknown.png)<br><br>
 
 ### 📝 Document จะมีการเก็บข้อมูลดังนี้
