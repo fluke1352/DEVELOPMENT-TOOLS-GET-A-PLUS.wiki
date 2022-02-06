@@ -2,6 +2,8 @@
 
 ### 	:video_game: Main Page  
 1.ออกแบบโดยใช้โปรเเกรม `Figma` โดยจะออกแบบโดยจะมีส่วนแสดงเกมและช่องค้นหา โดยจะมีComponentทั้งหมด 3 Componentโดยจะมี  
+* `Input Username`<br>  
+![Input username](https://media.discordapp.net/attachments/933341907982102590/939871226468376616/unknown.png)<br/>
 * `TopBar`<br>  
 ![TopBar](https://cdn.discordapp.com/attachments/804035716156883004/937254261568466974/unknown.png)<br/>  
 * `SearchBar`<br>  
