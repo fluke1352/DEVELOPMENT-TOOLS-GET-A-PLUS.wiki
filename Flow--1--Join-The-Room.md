@@ -19,7 +19,7 @@
 
 <img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Main-Page.png">
 
-ขั่นตอนใช้งาน
+ขั้นตอนใช้งาน
 1. User ต้องทำการกรอก `UserName`
 2. กดเลือกเกมที่ User ต้องการหาห้อง
 
@@ -27,8 +27,8 @@
 
 <img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Select-Page.png">
 
-ขั่นตอนใช้งาน
-1. เลือกห้องแชดที่ต้องการ
+ขั้นตอนใช้งาน
+1. เลือกห้องแชตที่ต้องการ
 2. Click ที่ห้อง
 
 ### 3. Room Page
