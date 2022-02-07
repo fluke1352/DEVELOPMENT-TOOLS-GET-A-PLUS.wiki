@@ -8,7 +8,7 @@
 + [Go to Flow 1](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Flow--1--Join-The-Room)
 + [Go to Flow 2](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Flow-2--Global-Message-Chat-Room)
 + [Go to Flow 3](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Flow-3--Create-Voice-Chat-Room)
-+ [Go to Technical](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Flow-3--Create-Voice-Chat-Room)
++ [Go to Technical](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Technical)
 
 ### Week 4
 + [Go to List of tasks](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/List-of-tasks)
