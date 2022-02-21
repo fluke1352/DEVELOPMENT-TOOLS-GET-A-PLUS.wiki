@@ -6,7 +6,7 @@
 เป็นหน้าที่จะแสดงหน้าเกมทั้งหมดที่สามารถสร้างห้องได้ และมี Navigate ให้ผู้ใช้สามารถ ไปหน้าอื่นได้ `ผู้ใช้ต้องทำการเลือก Navigate ขอห้องแชต`
 
 ### 2. หน้าห้องแชต `Chat Page`
-จะแสดงแชดการสนทานต่างๆ ของ User ใน Webside โดยมีข้อมูล `เวลา` `ชื่อ` `ข้อความ`
+จะแสดงแชดการสนทานต่างๆ ของ User ใน Website โดยมีข้อมูล `เวลา` `ชื่อ` `ข้อความ`
 
 ## UI Flow
 <img src="https://raw.githubusercontent.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/main/Assets/Flow-2.png">
