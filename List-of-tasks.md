@@ -12,3 +12,6 @@
 ### Deploy:
 * fontend ที่ [vercel](https://vercel.com)
 * backend ที่ [heroku](https://www.heroku.com/)
+
+### Review:
+* https://www.youtube.com/watch?v=4O_6SVLs0X8
