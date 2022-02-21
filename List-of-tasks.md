@@ -4,3 +4,6 @@
 
 [fontend](https://development-tools-get-a-plus.vercel.app/)  
 [backend](https://wannaplay-world-chat.herokuapp.com/world_chat)
+
+Feature Detail:
+Feature "World Chat": เป็นฟีเจอร์ที่ผู้ใช้งานสามารถพิมพ์แชทคุยกับผู้อื่นที่ได้เข้าใช้ในplatformนี้ด้วยกัน โดยเมือมีคนเข้าร่วมแชทจะมีการแสดงข้อความว่า "USERNAME join world chat" และเมื่อส่งข้อความจะมีการแสดง เวลา, username ผู้ส่ง, ข้อความที่ส่ง
