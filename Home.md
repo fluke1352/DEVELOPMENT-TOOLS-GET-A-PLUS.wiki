@@ -14,7 +14,7 @@
 + [Go to List of tasks](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/List-of-tasks)
 
 ### Week5
-+ [Go to List of tasks](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Project-Structure)
++ [Project Structure](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Project-Structure)
 
 
 ## Commit Template
