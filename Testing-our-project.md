@@ -43,3 +43,6 @@
     /integration/sprint1test.js
 ```
 5. รอการทดสอบจนเสร็จสิ้น
+
+# End-to-End test (code)
+<img src="https://cdn.discordapp.com/attachments/686119492723802132/955003020591120404/Screenshot_2022-03-19_190743.png">
