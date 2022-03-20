@@ -18,11 +18,13 @@
 
 ### Unit test Backend
 เป็นการเทส business logic โดยจะมีทั้งหมด 2 business logic
-1.เชื่อต่อกับ Socket Client
+1.เชื่อมต่อกับ Socket Client
 2.การส่ง message
 
 ### Integration test Backend
-wait for mac
+เป็นการทดสอบ การทำงานของระบบ โดยสร้าง Client มาทำการเชื่อมกับ backend
+1.ต่อ Socket กับ Server
+2.ส่ง Message
 
 ### End-to-end test
 เป็นการเทสFlowของระบบตั้งแต่ต้นจนจบโดยมีFlowดังนี้
