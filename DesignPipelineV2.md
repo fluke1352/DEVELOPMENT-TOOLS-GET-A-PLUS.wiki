@@ -17,6 +17,18 @@
 
 * ดึง Code ทั้งหมดจาก Branch main
 
+## Build frontend
+|Date|Build|Build success|Build failure|
+|:----:|:----:|:----:|:----:|
+|02/04/2565|21|17|4|
+|03/04/2565|3|2|1|
+
+## Build frontend
+|Date|Build|Build success|Build failure|
+|:----:|:----:|:----:|:----:|
+|02/04/2565|7|6|1|
+|03/04/2565|3|3|0|
+
 ```
   stage('Pull code') {
     steps {
