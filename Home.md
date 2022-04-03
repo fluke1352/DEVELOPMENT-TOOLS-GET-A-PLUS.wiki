@@ -22,7 +22,8 @@
 + [DesignPipeline](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/DesignPipeline)  
 
 ### Week7  
-+ [DesignPipelineV2](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/DesignPipelineV2)  
++ [DesignPipelineV2](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/DesignPipelineV2)
++ [Docker-Hub-&-Dockerfile](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Docker-Hub-&-Dockerfile)  
 
 ## Commit Template
   
