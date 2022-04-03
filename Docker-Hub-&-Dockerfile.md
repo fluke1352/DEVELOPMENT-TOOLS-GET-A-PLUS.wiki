@@ -33,3 +33,19 @@ CMD npm run start
 `CMD npm run start` : เมื่อทำการสร้าง Container ให้ใช้คำสั่งนี้  
 
 <hr>
+
+### Backend Dockerfile
+
+```dockerfile
+FROM node:16-alpine
+WORKDIR /app
+
+COPY package.json ./
+
+RUN npm install --production
+
+COPY . .
+
+EXPOSE 8080
+CMD [ "node", "server.js" ]
+```
