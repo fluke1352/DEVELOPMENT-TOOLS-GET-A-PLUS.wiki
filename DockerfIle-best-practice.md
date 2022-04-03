@@ -1,4 +1,3 @@
-# Dockerfile best practice
 ### Create ephemeral containers
 - Dockerfile ที่ดีควรมีสถานะที่ชั่วคราว คือ ตัว container ควรหยุดทำงาน ทำลาย แล้วสร้างใหม่ได้โดยมีการ config ที่ไม่ซับซ้อนและ setup ได้ง่าย
 
