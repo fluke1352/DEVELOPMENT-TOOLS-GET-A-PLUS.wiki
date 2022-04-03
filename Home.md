@@ -18,8 +18,11 @@
 + [Testing-our-project](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Testing-our-project)
 + [Testing-strategies](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Testing-strategies)
 
-### Week6
-+ [DesignPipeline](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/DesignPipeline)
+### Week6  
++ [DesignPipeline](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/DesignPipeline)  
+
+### Week7  
++ [DesignPipelineV2](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/DesignPipelineV2)  
 
 ## Commit Template
   
