@@ -28,7 +28,7 @@
 
 ### Week8
 + [Versioning](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Versioning)
-+ [Build Summary & Line Change and Commit Summary](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Build-Summary-&-Line-Change-and-Commit- Summary)
++ [Build Summary & Line Change and Commit Summary](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Build-Summary-&-Line-Change-and-Commit-Summary)
 
 ## Commit Template
   
