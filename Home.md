@@ -27,7 +27,7 @@
 + [Dockerfile-best-practice](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/DockerfIle-best-practice)  
 
 ### Week8
-
++ [Versioning](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Versioning)
 
 ## Commit Template
   
