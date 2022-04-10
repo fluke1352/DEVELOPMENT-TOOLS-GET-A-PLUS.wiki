@@ -17,7 +17,7 @@ _ข้อมูลเมื่อวันที่ 10/4/2022_
 
 _ข้อมูลเมื่อวันที่ 10/4/2022_
 
-## Line Change And Commit Summary ON Wiki
+## Line Change And Commit Summary ON Code
 
 | No. | Name               | Line Change (%) | No. of Commit (%) |
 |-----|--------------------|-----------------|-------------------|
