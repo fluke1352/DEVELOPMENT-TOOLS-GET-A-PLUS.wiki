@@ -31,7 +31,7 @@
 + [Build Summary & Line Change and Commit Summary](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Build-Summary-&-Line-Change-and-Commit-Summary)
 
 ### Week9
-+ [Features Summary & Line Change and Commit Summary](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-Features)
++ [Features Summary & Line Change and Commit Summary](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Features-Summary-&-Line-Change-and-Commit-Summary)
 + [Docker Security](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Docker-Security)
 + [12 Factor](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/12-factor)
 + [12 Factor with docker](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/12-Factor-with-Docker)
