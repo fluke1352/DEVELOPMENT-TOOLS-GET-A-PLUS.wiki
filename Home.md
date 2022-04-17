@@ -30,6 +30,11 @@
 + [Versioning](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Versioning)
 + [Build Summary & Line Change and Commit Summary](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Build-Summary-&-Line-Change-and-Commit-Summary)
 
+### Week9
++ [สรุป Features](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B-Features)
++ [Docker Security](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Docker-Security)
++ [12 Factor](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/12-factor)
+
 ## Commit Template
   
   ใส่ Tag ด้านหน้า Description แล้วใส่ Note รายละอียดไว้ด้านหลัง 
