@@ -50,7 +50,7 @@ _ข้อมูลเมื่อวันที่ 10/4/2022_
 
 | No. | Name               | Line Change (%) | No. of Commit (%) |
 |:-----:|:-----------:|:-------------:|:---------:|
-| 1   | Fluke_JIRAYU       |    32   |        26|
+| 1   | Fluke_JIRAYU       |    32   |        36|
 | 2   | takai              |    15   |        20 |
 | 3   | Sakarn             |    5   |        14|
 | 4   | Jirayuth Dokkathin |    35   |        13|
