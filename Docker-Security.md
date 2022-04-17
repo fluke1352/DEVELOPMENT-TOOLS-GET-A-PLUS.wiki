@@ -26,11 +26,44 @@
 ## D07 - Resource Protection
 * ควรใส่ใจเรื่องการป้องกันเกี่ยวกับ resource ของเครื่อง เช่น CPU, RAM อาจจะต้องพิจรณาเรื่อง OOM ถ้าใช้เครื่อง linux
 
-## D8 - Container Image Integrity and Origin
+## D08 - Container Image Integrity and Origin
 * การใช้ image ควรเป็นตัว image เดิมตั้งแต่การเริ่มจนไปถึง deploy
 
-## D9 - Follow Immutable Paradigm
+## D09 - Follow Immutable Paradigm
 * ควรกำหนดให้ container ทำงานแบบ Read-Only เพื่อเพิ่มความปลอดภัย
 
 ## D10 - Logging
 * ไม่ว่าจะทำอะไรก็ควรมีการเก็บบันทึกไว้เสมอ ว่าเกิดอะไรขึ้น เพื่อจะตาม track ได้เมื่อมีปัญหา ควรเก็บไว้นอก container อาจเก็บเป็นแบบรีโมท ก็ได้
+
+### ตัวอย่าง Docker image
+
+Frontend
+```
+FROM node:16-alpine => ตรงกับ D8 - Container Image Integrity and Origin
+
+RUN mkdir -p /usr/src/app
+WORKDIR /usr/src/app
+COPY package.json .
+COPY package-lock.json .
+RUN npm install
+
+COPY . .
+
+RUN npm run build
+EXPOSE 3000 => ตรงกับ D05 - Maintain Security Contexts
+CMD npm run start
+```
+Backend
+```
+FROM node:16-alpine => ตรงกับ D8 - Container Image 
+WORKDIR /app
+
+COPY package.json ./
+
+RUN npm install --production
+
+COPY . .
+
+EXPOSE 8080 => ตรงกับ D05 - Maintain Security Contexts
+CMD [ "node", "server.js" ]
+```
