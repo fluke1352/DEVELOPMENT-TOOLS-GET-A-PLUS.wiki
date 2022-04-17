@@ -1,1 +1,21 @@
 ## Docker Security
+
+# สรุปเรื่อง Docker OWASP
+
+## D01 - Secure User Mapping
+* การ run application container โดย root จะทำให้มีปัญหาได้ เมื่อ container มีช่องโหว่ hacker ก็จะสามารถเข้าควบคุม container ได้โดยสมบูรณ์
+* การป้องกันทำได้หลายวิธี เช่น การเลือกที่จะไม่ใช้ `--privileged` flag เป็นต้น
+
+## D02 - Patch Management Strategy
+* ต้องมีการกำหนด policy ในการทำ pacthing ทั้งในกรณีปกติและกรณีฉุกเฉินเสมอ
+* หรืออาจเรียกได้ว่า ควรมีการวางแผนรับมือทางด้าน security ไว้อย่างดี
+
+## D03 - Network Segmentation and Firewalling
+* กำหนดระดับการเข้าถึงของ container ให้แน่ชัดซึ่งจะต้องมีการวางโครง Network ที่ดี
+* ควรมีการตั้ง strict firewall/routing กำหนดว่าใครเข้าถึงตรงไหนได้บ้าง
+
+## D04 - Secure Defaults and Hardening
+* ใน container ควรมีแต่สิ่งจำเป็น ยิ่งมีสิ่งไม่จำเป็นมาก attack serface ก็ยิ่งมีมากและจะหาช่องโหว่ยากขึ้น
+
+## D05 - Maintain Security Contexts
+* ควรแยกระบบงานหน้าบ้านกับหลังบ้านให้อยู่คนละเเครื่อง เพราะ จะได้จัดการและสังเกตุช่องโหว่ได้ง่าย การจัดการเรื่องความปลอดภัยก็จะง่ายขึ้น
