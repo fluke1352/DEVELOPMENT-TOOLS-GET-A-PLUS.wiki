@@ -15,16 +15,35 @@
 ### Test
 การได้ทำการUpdateใน[TestUpdate](https://github.com/fluke1352/DEVELOPMENT-TOOLS-GET-A-PLUS/wiki/Testing-strategies)
 
+## Auto Build Summary
+| Date      | Build Success | Build Failure |
+|-----------|---------------|---------------|
+
+| 10/4/2022 | 15            | 76            |
+
+_ข้อมูลเมื่อวันที่ 10/4/2022_
+
+### Line Change And Commit Summary ON Wiki
+
+| No. | Name               | Line Change (%) | No. of Commit (%) |
+|:-----:|:--------:|:-----:|:--------:|
+| 1   | Fluke_JIRAYU       |   20   |   24  |
+| 2   | takai              |   19   |   16  |
+| 3   | Sakarn             |   19   |   20  |
+| 4   | Jirayuth Dokkathin |   22   |   17  |
+| 5   | phawit-s           |   20   |   24  |
+
+_ข้อมูลเมื่อวันที่ 17/4/2022_
 
 ### Line Change And Commit Summary ON Code ก่อนเพิ่มfeatureใหม่ 
 
 | No. | Name               | Line Change (%) | No. of Commit (%) |
 |:-----:|:--------:|:-----:|:--------:|
-| 1   | Fluke_JIRAYU       |   22   |   24.8|
-| 2   | takai              |   21   |   16.2|
+| 1   | Fluke_JIRAYU       |   22   |   39.9|
+| 2   | takai              |   21   |   16.6|
 | 3   | Sakarn             |   18   |   19.3|
-| 4   | Jirayuth Dokkathin |   19   |   17.4|
-| 5 | phawit-s             |   20   |   22.4|
+| 4   | Jirayuth Dokkathin |   19   |   12.1|
+| 5 | phawit-s             |   20   |   12.1|
 
 _ข้อมูลเมื่อวันที่ 10/4/2022_
 
