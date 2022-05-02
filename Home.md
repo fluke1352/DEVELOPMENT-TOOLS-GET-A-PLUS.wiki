@@ -60,9 +60,9 @@
 * `perf` เเก้ไขให้ประสิทธิภาพดีขึ้น
 
 ## Branch
-* `main` เป็นbranchหลักสำหลัดโปรเจค
+* `main` เป็นbranchหลักสำหรับโปรเจค
 * `feature` เป็นbranchที่สร้างมาเพื่อทำfeatureหนึ่งๆแล้วเมื่อเสร็จสิ้นจะmergeกับmainแล้วจะหายไป
-* `develop` เป็นbranchที่เป็นก่อนขึ้นmain
+* `develop` เป็นbranchที่ใช้รวมโค้ดของทั้ง frontend และ backend ก่อนนำไป test เพื่อนำไปเข้า main
 
 ## Work Process
 1.`Fork repository` จากหน้าหลักมาใน repository ของสมาชิกแต่ละบุคคล  
